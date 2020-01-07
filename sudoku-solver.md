@@ -42,8 +42,8 @@ Sudoku is made up of 9x9 grid of cells, totaling 81. There seems to be a couple 
     side = side[0] / 9
     for i in range(9):
         for j in range(9):
-            p1 = (i * side, j * side)              # Top left corner of the individual cell
-            p2 = ((i + 1) * side, (j + 1) * side)  # Bottom right corner of the individual cell
+            p1 = (i * side, j * side)        
+            p2 = ((i + 1) * side, (j + 1) * side) 
             cells.append((p1, p2))
 ```
 
